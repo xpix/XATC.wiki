@@ -24,7 +24,10 @@ Comming soon
 
 ## Build instructions
 1. Mill this part, you can use the cam Moves in the fusion model.
-2. grind 2 of the nut's close to the hole
-3. screw the servo on the platform
-4. 
+2. screw the servo on the platform
+3. screw linear bearing on platform
+4. screw wrench on bearing, i used a POM piece and drill holes in wrench and holder
+5. use servo horn to hold wagon of linear bearing in position
+6. grind 2 of the nut's close to the hole
+7. use 2 threaded rods and install platform on cnc3040
 
